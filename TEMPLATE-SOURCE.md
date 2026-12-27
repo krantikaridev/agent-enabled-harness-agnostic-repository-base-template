@@ -4,8 +4,9 @@ Source repo: krantikaridev/agent-skills
 Source path: skills/agent-ready-repo/templates
 Source commit: 22e9899bc0b34f8f9731b6573d688c6a247a82ad
 
-The tree was first generated from that source by `skills/agent-ready-repo/scripts/materialize-template.sh`.
-This repository has since been changed directly (see "Changed here"), so it is not a pure copy of the source.
+The source commit above is on the unmerged agent-skills pull request #5 (branch `cursor/sister-playbook-skills-b1f5`), not on its main branch.
+The tree here does not match that commit: files such as `AGENTS.md`, `README.md`, `docs/README.md` and `docs/SKILL-MAP.md` were edited in this repository.
+Treat this repository, not the source, as the current template until the two are reconciled.
 This file lists everything the template is built from. Update it in the same pull request as any change below.
 
 ## Shared skills and roles (krantikaridev/agent-skills)
@@ -42,4 +43,4 @@ These came in as pull requests on this repository, not from the agent-skills sou
 - `spec/` starter and the prodstead-spec CI check (#7)
 - `docs/DRIVE.md` (#8)
 
-Until these are moved into the agent-skills `templates/` folder, running the materialize script would overwrite them.
+Do not run the materialize script over this repository until the source is reconciled. It would overwrite these and other edits.
