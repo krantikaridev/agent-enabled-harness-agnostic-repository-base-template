@@ -62,3 +62,9 @@ The maintainer can ask a second-brain agent to answer for them. Its answer count
 - Names use terms from `docs/GLOSSARY.md`.
 - No duplicated user-facing literals: messages live in one module; repeated test set-up becomes a helper.
 - No new dependency without maintainer approval. New dependencies are pinned, licence-checked and at least two weeks old.
+
+## Specification
+
+The specification lives in `spec/` and is checked with prodstead-spec. `.prodstead-spec/` holds the vendored prodstead-spec skills, version 0.2.0, described in `.prodstead-spec/README.md`. Do not edit those skill files.
+
+A new repository starts with the sample in `spec/`. Replace that sample with the project's own idea and claims, following `.prodstead-spec/skills/write-spec/SKILL.md`. Before review, run `npx --yes prodstead-spec@0.2.0 check .`. It must print `ok`. CI runs the same check on pull requests and on pushes to `main`.

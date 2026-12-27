@@ -14,4 +14,4 @@ The files under `skills/` are exactly what `npx prodstead-spec@0.2.0 init` write
 - Start with `skills/write-spec/SKILL.md` to write a spec, then `skills/build-story/SKILL.md` to build it.
 - The tool needs Node 22 or later. Run it as `npx prodstead-spec@0.2.0 <command>`, for example `check`, `tests`, `verify`, `next` and `status`.
 - Do not edit the skill files. To update, run `npx prodstead-spec@<version> init --agents claude-code` in a scratch copy, copy the new `.prodstead-spec/skills/` here, and update the version and commit in this file.
-- Not included: the sample `spec/` that `init` writes, the editor schema settings in `.vscode/settings.json`, the agent instruction block, and the upstream CLI source, tests and examples. A project adds its own `spec/` when it starts writing one.
+- Not included: the editor schema settings in `.vscode/settings.json`, the agent instruction block, and the upstream CLI source, tests and examples. This template ships a minimal starter `spec/` so `npx --yes prodstead-spec@0.2.0 check .` prints `ok` on a fresh copy. Replace that sample when the project writes its own specification.
