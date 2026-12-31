@@ -17,6 +17,7 @@
 | `scripts/generate-codemap.sh` | Regenerates `docs/CODEMAP.md` |
 | `scripts/protect-main.sh` | Branch protection for `main` |
 | `scripts/check-client-terms.sh` | Fails if a listed client name appears in another tracked file |
+| `docs/COMMS.md`, `docs/ONBOARDING.md`, `agents.yml.example` | How people and agents talk, how to add a person with their own agents, and the register of agents |
 | `input/` | Raw signals, gitignored |
 | `.github/` | Issue templates, the label catalog, issue types, CI, branch protection |
 
