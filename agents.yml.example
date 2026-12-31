@@ -1,0 +1,9 @@
+# Copy to agents.yml. One row per agent. No secrets, no phone numbers.
+agents:
+  - name: example-agent
+    owner: <person>            # the human who answers for this agent
+    tool: <claude-code|grok-bot|gemini|other>
+    chat_id: "@example-agent:<server>"
+    github_identity: <the owner's account or a bot account the owner controls>
+    repos: [<owner/repo>]
+    rooms: [shared, dedicated-with-<person>]
