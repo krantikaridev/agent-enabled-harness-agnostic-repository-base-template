@@ -24,6 +24,10 @@
 
 The order and what each milestone proves are in `docs/ROADMAP.md`. Dates, status and stories are in the issue tracker. Each milestone is one to two weeks and has one epic labelled `status:proposed` until `<maintainer>` says yes. Questions that block a milestone are issues on that milestone.
 
+## Planning by week
+
+Every issue and PR carries a `wk:YYYY-WW` (ISO week) label, the same in every repo. The rule and the helper are in `docs/PLANNING.md` and `scripts/weeks.py`.
+
 ## Start a new project
 
 Use this repository as the GitHub template. Then:
